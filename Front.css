@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+
+  background-image: url(PNG.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/*Modificar el titulo de la pag*/
+.mi-titulo {
+
+  color: rgb(255, 255, 255);
+  font-size: 55px;
+  font-weight: bold;
+  text-align: center;
+
+  font-family: 'Lato', sans-serif;
+
+
+}
+
+/*Modificar el Subtitulo de la pag*/
+
+.mi-parrafo {
+  color: rgb(255, 255, 255);
+  font-size: 55px;
+  font-weight: bold;
+  text-align: center;
+  font-family: 'Lato', sans-serif;
+}
+
+
+
+
+
+
+
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  height: 22vh;
+
+  font-family: 'Poppins', sans-serif;
+}
+
+.botones {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.INICIO {
+  position: relative;
+   top: 20px;
+  /* Mueve hacia abajo */
+  left: -869px;
+
+
+  padding: 15px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  /* azul */
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  box-shadow: 0 4px 6px rgb(0, 0, 0);
+}
+
+.INICIO:hover {
+  background-color: #15ff00;
+  /* azul más oscuro al pasar el mouse */
+  transform: scale(1.05);
+  /* efecto de agrandarse */
+}
+
+.GH {
+  position: relative;
+  top: 20px;
+  /* Mueve hacia abajo */
+  left: -869px;
+
+
+  padding: 15px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  /* azul */
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgb(0, 0, 0);
+}
+
+.GH:hover {
+  background-color: #15ff00;
+  /* azul más oscuro al pasar el mouse */
+  transform: scale(1.05);
+  /* efecto de agrandarse */
+}
+
+.FB {
+
+  position: relative;
+   top: 20px;
+  /* Mueve hacia abajo */
+  left: -869px;
+
+  padding: 15px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  /* azul */
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgb(0, 0, 0);
+}
+
+.FB:hover {
+  background-color: #15ff00;
+  /* azul más oscuro al pasar el mouse */
+  transform: scale(1.05);
+  /* efecto de agrandarse */
+}
+
+.IG {
+
+  position: relative;
+  top: 20px;
+  /* Mueve hacia abajo */
+  left: -869px;
+
+
+
+  padding: 15px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  /* azul */
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgb(0, 0, 0);
+}
+
+.IG:hover {
+  background-color: #15ff00;
+  /* azul más oscuro al pasar el mouse */
+  transform: scale(1.05);
+  /* efecto de agrandarse */
+}
+
+
+.mi-subparrafo {
+  position: relative;
+  top: 76px;
+  left: 10px;
+
+  margin-top: 480px;
+
+  color: rgb(255, 255, 255);
+  text-align: start;
+  font-size: 220%;
+ font-family: cursive;
+
+}
